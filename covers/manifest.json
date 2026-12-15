@@ -401,6 +401,72 @@
       "bytes": 42247,
       "sha256": "4d4cbb4a297810b1ff4c408cb8fcb78a1bfc441578f4bfb4c4b06efdd57f911e",
       "note": "咸鱼单机 Minecraft v1.19.1 本篇通用封面，图中未标具体版本。"
+    },
+    "metro-2033-redux": {
+      "name": "地铁 2033 重制版",
+      "file": "metro-2033-redux.jpg",
+      "source": "Steam",
+      "page": "https://store.steampowered.com/app/286690/?l=schinese",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg?t=1792681167",
+      "width": 460,
+      "height": 215,
+      "bytes": 39613,
+      "sha256": "2805529f720aec0ec704772a4018a76159d535a4cc09e23450eb962337c4fbc9"
+    },
+    "metro-last-light-redux": {
+      "name": "地铁：最后的曙光 重制版",
+      "file": "metro-last-light-redux.jpg",
+      "source": "Steam",
+      "page": "https://store.steampowered.com/app/287390/?l=schinese",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/287390/header.jpg?t=1792681177",
+      "width": 460,
+      "height": 215,
+      "bytes": 47131,
+      "sha256": "72df4bb8cf39dfa97770f737b5bb3f057066ab405d2a87fcbc9ed1cd4893fc00"
+    },
+    "ea-sports-fc-26": {
+      "name": "EA SPORTS FC 26",
+      "file": "ea-sports-fc-26.jpg",
+      "source": "Steam",
+      "page": "https://store.steampowered.com/app/3405690/?l=schinese",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3405690/2d96aa1b06e453cd62dae9029d412f19e61932c3/header.jpg?t=1789751159",
+      "width": 460,
+      "height": 215,
+      "bytes": 58733,
+      "sha256": "899844cadf8b7cbcdcde84dbc4c5e248fc77c69bd98821343f1c2456d9ee08fe"
+    },
+    "fallout-4": {
+      "name": "辐射 4",
+      "file": "fallout-4.jpg",
+      "source": "Steam",
+      "page": "https://store.steampowered.com/app/377160/?l=schinese",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg?t=1786648137",
+      "width": 460,
+      "height": 215,
+      "bytes": 37114,
+      "sha256": "1d90e4bffb552583c8183095756edfa784e10cc2b79e552e31371de0eb83ab42"
+    },
+    "fallout-new-vegas": {
+      "name": "辐射：新维加斯",
+      "file": "fallout-new-vegas.jpg",
+      "source": "Steam",
+      "page": "https://store.steampowered.com/app/22380/?l=schinese",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876",
+      "width": 460,
+      "height": 215,
+      "bytes": 42964,
+      "sha256": "827a01cff5d4acfed480cdc89af447b64aeddb81e5eb23e482e96cf361993f55"
+    },
+    "mirrors-edge": {
+      "name": "镜之边缘",
+      "file": "mirrors-edge.jpg",
+      "source": "Steam",
+      "page": "https://store.steampowered.com/app/17410/?l=schinese",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17410/header.jpg?t=1777394972",
+      "width": 460,
+      "height": 215,
+      "bytes": 28595,
+      "sha256": "332f8ca85c58b2cee293fd9fb8ed7842f0f055aba5f767bcd7d784608e5d58fb"
     }
   }
 }
